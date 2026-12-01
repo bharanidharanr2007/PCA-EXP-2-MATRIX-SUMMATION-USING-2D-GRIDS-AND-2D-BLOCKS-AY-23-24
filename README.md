@@ -1,6 +1,6 @@
 # PCA-EXP-2-Matrix-Summation-using-2D-Grids-and-2D-Blocks-AY-23-24
 
-<h3>BHARANIDHARAN R/h3>
+<h3>BHARANIDHARAN R</h3>
 <h3>REG NO 212224110012</h3>
 <h3>EX. NO 2</h3>
 <h3>23-11-2026</h3>
